@@ -5,7 +5,7 @@
 
 <h1 align="center">⚡ DEEKSHITH | THE DEVELOPER UNIVERSE</h1>
 <p align="center">
-  <b>AI & ML Enthusiast · Full-Stack Developer · Python Developer</b>
+  <b>Full-Stack Engineer · AI Engineer · Python · FastAPI · Data Engineer</b>
 </p>
 <p align="center">
   <i>Building practical technology, exploring intelligent systems, and turning ideas into working products.</i>
